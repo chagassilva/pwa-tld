@@ -1,0 +1,21 @@
+{
+  "name": "TLD - Captação de Comprovantes",
+  "short_name": "TLD",
+  "description": "Aplicativo de logística para motoristas TLD.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EDF2F4",
+  "theme_color": "#1B263B",
+  "icons": [
+    {
+      "src": "https://ui-avatars.com/api/?name=TLD&background=1B263B&color=F26419&size=192&bold=true",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://ui-avatars.com/api/?name=TLD&background=1B263B&color=F26419&size=512&bold=true",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
